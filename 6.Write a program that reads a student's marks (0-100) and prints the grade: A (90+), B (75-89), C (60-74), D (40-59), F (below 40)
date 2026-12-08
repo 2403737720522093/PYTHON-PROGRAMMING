@@ -1,0 +1,11 @@
+stud_mark=int(input("enter the student mark:"))
+if(stud_mark>90):
+  print("grade:A")
+elif(stud_mark>=75 and stud_mark<=89):
+  print("grade:B")
+elif(stud_mark>=60 and stud_mark<=74):
+  print("grade:C")
+elif(stud_mark>=40 and stud_mark<=59):
+  print("grade:D")
+else:
+  print("grade:F")
