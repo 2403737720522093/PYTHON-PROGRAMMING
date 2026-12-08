@@ -1,0 +1,5 @@
+stud_mark=int(input("enter the student mark:"))
+if(stud_mark>50):
+  print("pass")
+else:
+  print("fail")
