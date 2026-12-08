@@ -1,0 +1,6 @@
+name="Kowsika"
+age=20
+height=180.6
+print(type(name))
+print(type(age))
+print(type(height))
