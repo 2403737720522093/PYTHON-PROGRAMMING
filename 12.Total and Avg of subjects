@@ -1,0 +1,8 @@
+n_sub=int(input("enter the number of subjects:"))
+tot=0
+for i in range(n_sub):
+  marks=int(input("enter the marks:"))
+  tot+=marks
+avg=tot/n_sub
+print(tot)
+print(avg)
