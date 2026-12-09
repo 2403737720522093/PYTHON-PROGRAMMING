@@ -1,0 +1,6 @@
+n_marks=int(input("enter the number of marks:"))
+list=[]
+for i in range(n_marks):
+  marks=int(input("enter the mark:"))
+  list.append(marks)
+print(list)
