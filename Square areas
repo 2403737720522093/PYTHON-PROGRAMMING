@@ -1,0 +1,4 @@
+Squ_sides = [1,2,3,4,5]
+for i in range(len(Squ_sides)):
+  Squ_sides[i] = Squ_sides[i]**2
+print(Squ_sides)
