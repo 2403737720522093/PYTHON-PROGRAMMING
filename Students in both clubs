@@ -1,0 +1,12 @@
+python=["Asha","Ravi","Meena","Karan"]
+AI=["Meena","Divya","Ravi"]
+newlist=[]
+for i in range(len(python)):
+  for j in range(len(AI)):
+    if(python[i]==AI[j]):
+      newlist.append(python[i])
+print("Original lists: ")
+print(python)
+print(AI)
+print(newlist)
+
