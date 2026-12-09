@@ -1,0 +1,8 @@
+r_num = [101,105,102,108,103]
+target = 108
+for i in range(len(r_num)):
+  if(r_num[i]==target):
+    print("Found: ",i)
+    break
+else:
+    print("not found")
