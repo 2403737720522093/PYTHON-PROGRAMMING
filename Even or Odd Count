@@ -1,0 +1,10 @@
+number = [12,7,9,20,5,8]
+count1 = 0
+count2 = 0
+for i in number:
+  if(i%2==0):
+    count1 += 1
+  else:
+    count2 += 1 
+print("Even count:",count1)
+print("Odd count:",count2)
