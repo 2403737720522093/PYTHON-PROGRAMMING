@@ -1,0 +1,13 @@
+scores = [45, 88, 67, 90, 82]
+
+highest = scores[0]
+second = scores[0]
+
+for i in scores:
+    if i > highest:
+        second = highest
+        highest = i
+    elif i > second and i != highest:
+        second = i
+
+print(second)
