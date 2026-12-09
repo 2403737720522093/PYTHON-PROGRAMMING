@@ -1,0 +1,11 @@
+list = [10,15,22,7,8,9]
+new_list1 = []
+new_list2 = []
+for i in range(len(list)):
+  if(list[i]%2==0):
+    new_list1.append(list[i])
+  else:
+    new_list2.append(list[i])
+print(new_list1)
+print(new_list2)
+    
